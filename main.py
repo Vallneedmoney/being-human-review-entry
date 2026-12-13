@@ -1,6 +1,7 @@
 """Entry for make.fun's 'Funniest One-Line Review of Being Human Wins'.
 
-Writes the one-line review to /output/entry.txt (UTF-8).
+Writes the one-line review to /output/entry.txt (UTF-8, no trailing newline).
+The star rating closes the sentence, as the brief requires.
 """
 
 import os
